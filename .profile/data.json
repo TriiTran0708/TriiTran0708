@@ -1,13 +1,13 @@
 {
- "key": "3c850619",
+ "key": "c9fd80e8",
  "stars": 2,
- "contributions": 84,
+ "contributions": 86,
  "repos": 15,
  "followers": 2,
  "languages": [
   [
    "HTML",
-   272972
+   265994
   ],
   [
    "CSS",
@@ -15,51 +15,14 @@
   ],
   [
    "JavaScript",
-   147455
+   147598
   ],
   [
    "TypeScript",
-   1636
+   1662
   ]
  ],
  "days": [
-  [
-   {
-    "c": 1,
-    "day": 22,
-    "today": false
-   },
-   {
-    "c": 0,
-    "day": 23,
-    "today": false
-   },
-   {
-    "c": 0,
-    "day": 24,
-    "today": false
-   },
-   {
-    "c": 0,
-    "day": 25,
-    "today": false
-   },
-   {
-    "c": 0,
-    "day": 26,
-    "today": false
-   },
-   {
-    "c": 0,
-    "day": 27,
-    "today": false
-   },
-   {
-    "c": 0,
-    "day": 28,
-    "today": false
-   }
-  ],
   [
    {
     "c": 1,
@@ -131,15 +94,41 @@
    {
     "c": 0,
     "day": 12,
-    "today": true
+    "today": false
    }
+  ],
+  [
+   {
+    "c": 2,
+    "day": 13,
+    "today": true
+   },
+   null,
+   null,
+   null,
+   null,
+   null,
+   null
   ]
  ],
  "streak": {
-  "current": 0,
+  "current": 1,
   "longest": 4
  },
- "pins": [],
+ "pins": [
+  {
+   "name": "SoundScape",
+   "url": "https://github.com/TriiTran0708/SoundScape",
+   "text": "SoundScape-For your life",
+   "fork": false,
+   "stars": 1,
+   "language": "HTML",
+   "topics": [
+    "music-player",
+    "website"
+   ]
+  }
+ ],
  "all": [
   {
    "name": "TriiTran0708",
@@ -157,7 +146,10 @@
    "fork": false,
    "stars": 1,
    "language": "HTML",
-   "topics": []
+   "topics": [
+    "music-player",
+    "website"
+   ]
   },
   {
    "name": "thuchanh",
