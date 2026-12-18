@@ -1,5 +1,5 @@
 {
- "key": "de3732b",
+ "key": "bd613aec",
  "stars": 2,
  "contributions": 86,
  "repos": 15,
@@ -121,9 +121,13 @@
    {
     "c": 0,
     "day": 17,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 18,
     "today": true
    },
-   null,
    null
   ]
  ],
