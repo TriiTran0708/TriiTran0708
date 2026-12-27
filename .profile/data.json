@@ -1,10 +1,14 @@
 {
- "key": "5121d5c5",
+ "key": "5b7a33c0",
  "stars": 2,
- "contributions": 123,
+ "contributions": 126,
  "repos": 15,
  "followers": 2,
  "languages": [
+  [
+   "JavaScript",
+   293410
+  ],
   [
    "HTML",
    268321
@@ -12,10 +16,6 @@
   [
    "CSS",
    184388
-  ],
-  [
-   "JavaScript",
-   167512
   ],
   [
    "TypeScript",
@@ -99,7 +99,7 @@
   ],
   [
    {
-    "c": 0,
+    "c": 3,
     "day": 27,
     "today": true
    },
@@ -112,7 +112,7 @@
   ]
  ],
  "streak": {
-  "current": 2,
+  "current": 3,
   "longest": 4
  },
  "pins": [
@@ -122,7 +122,7 @@
    "text": "SoundScape-For your life",
    "fork": false,
    "stars": 1,
-   "language": "HTML",
+   "language": "JavaScript",
    "topics": [
     "music-player",
     "website"
@@ -145,7 +145,7 @@
    "text": "SoundScape-For your life",
    "fork": false,
    "stars": 1,
-   "language": "HTML",
+   "language": "JavaScript",
    "topics": [
     "music-player",
     "website"
