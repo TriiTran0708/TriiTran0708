@@ -1,25 +1,25 @@
 {
- "key": "c35d7bd6",
+ "key": "f2f282c3",
  "stars": 2,
  "contributions": 126,
  "repos": 15,
  "followers": 2,
  "languages": [
   [
-   "JavaScript",
-   293410
-  ],
-  [
    "HTML",
-   268321
+   268183
   ],
   [
    "CSS",
    184388
   ],
   [
+   "JavaScript",
+   149137
+  ],
+  [
    "TypeScript",
-   1662
+   9838
   ]
  ],
  "days": [
@@ -138,7 +138,7 @@
    "text": "SoundScape-For your life",
    "fork": false,
    "stars": 1,
-   "language": "JavaScript",
+   "language": "HTML",
    "topics": [
     "music-player",
     "website"
@@ -161,7 +161,7 @@
    "text": "SoundScape-For your life",
    "fork": false,
    "stars": 1,
-   "language": "JavaScript",
+   "language": "HTML",
    "topics": [
     "music-player",
     "website"
